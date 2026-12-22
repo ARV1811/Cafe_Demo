@@ -1,0 +1,68 @@
+import { HeroSlide } from "@/types";
+
+export const HERO_SLIDES: HeroSlide[] = [
+  {
+    id: "slide-pizza",
+    badge: "Wood-Fired Signature",
+    headlineTop: "Good Food. Good Mood.",
+    headlineScript: "Cafe",
+    subheadline: "Stone-baked 48-hour sourdough pizza topped with torn burrata & garden basil.",
+    description:
+      "Every crust is hand-stretched to order, fired at 450°C, and finished with cold-pressed olive oil and vine-ripened San Marzano tomatoes.",
+    primaryCtaLabel: "Order Now",
+    secondaryCtaLabel: "Explore Menu",
+    featuredDishName: "Burrata & Basil Margherita",
+    featuredDishPrice: 499,
+    featuredDishId: "pizza-margherita-burrata",
+    image: "/images/hero-pizza.jpg",
+    accentNote: "Fresh mozzarella & sweet basil",
+  },
+  {
+    id: "slide-pasta",
+    badge: "Handmade Daily",
+    headlineTop: "Silky Bronze-Die Pasta.",
+    headlineScript: "Craft",
+    subheadline: "Slow-simmered roasted tomato ragu & creamy burrata over fresh rigatoni.",
+    description:
+      "Rolled fresh each morning in our open kitchen with heritage semolina flour, aged Parmigiano-Reggiano, and aromatic garden herbs.",
+    primaryCtaLabel: "Order Now",
+    secondaryCtaLabel: "Explore Menu",
+    featuredDishName: "Pomodoro Burrata Rigatoni",
+    featuredDishPrice: 469,
+    featuredDishId: "pasta-pomodoro-burrata",
+    image: "/images/hero-pasta.jpg",
+    accentNote: "24-month aged Parmigiano",
+  },
+  {
+    id: "slide-burger",
+    badge: "House Favorite",
+    headlineTop: "Seared Brioche Perfection.",
+    headlineScript: "Bite",
+    subheadline: "Double-seared smashed patty, aged cheddar & caramelized onion jam.",
+    description:
+      "Tucked inside pillowy house-baked milk brioche with crisp baby arugula, signature burgundy-pepper glaze, and rosemary-salted fries.",
+    primaryCtaLabel: "Order Now",
+    secondaryCtaLabel: "Explore Menu",
+    featuredDishName: "Brew & Bite Signature Smash",
+    featuredDishPrice: 399,
+    featuredDishId: "burger-signature-smash",
+    image: "/images/hero-burger.jpg",
+    accentNote: "Served with rosemary fries",
+  },
+  {
+    id: "slide-dessert",
+    badge: "Roastery & Patisserie",
+    headlineTop: "Eat Well. Live Better.",
+    headlineScript: "Brew",
+    subheadline: "Velvety espresso tiramisu paired with iced caramel single-origin pours.",
+    description:
+      "End on a warm note with mascarpone whipped to order, roasted single-origin espresso beans, and seasonal pastries baked before sunrise.",
+    primaryCtaLabel: "Order Now",
+    secondaryCtaLabel: "Explore Menu",
+    featuredDishName: "Espresso Mascarpone Tiramisu",
+    featuredDishPrice: 319,
+    featuredDishId: "dessert-classic-tiramisu",
+    image: "/images/hero-dessert.jpg",
+    accentNote: "Single-origin house roast",
+  },
+];
